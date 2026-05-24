@@ -1,0 +1,8 @@
+{
+  "category": "document",
+  "lifecycle_stage": "raw",
+  "source_type": "upload",
+  "source_ref": "telegram:123",
+  "mime_type": "text/plain",
+  "tags": ["demo", "upload"]
+}

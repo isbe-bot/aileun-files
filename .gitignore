@@ -1,0 +1,17 @@
+node_modules/
+runtime/
+.env
+.env.*
+.secrets/
+*.key
+*.pem
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+coverage/
+dist/
+.DS_Store
+*.log
